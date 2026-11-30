@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Haroon — Developer</title>
+<meta name="description" content="Muhammad Haroon — developer with 6+ years in SEO, deep Google AdSense policy and monetization experience, and community-driven game development.">
+<meta property="og:title" content="Muhammad Haroon — SEO, AdSense & Game Developer">
+<meta property="og:description" content="6+ years ranking and monetizing websites, plus hands-on game development with indie communities.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident, technical, a builder who ranks things and ships games
+   IDEA: a platformer level — the hero climbs a rising ranking graph to the #1 flag
+   PICTURE: SVG level of stacked blocks shaped like a traffic chart, character, flag, coins
+   COLOUR and TYPE: cobalt field, off-white ground, ink, one lime accent; Unbounded + Inter
+   LAYOUT: full-bleed cobalt hero, then levels (sections) as numbered stages, contact at the end */
+:root{color-scheme:light dark;
+--bg:light-dark(#f5f6f1,#0c0f1a);--ink:light-dark(#11141b,#eef0f6);--mute:light-dark(#4b5160,#a3a9b9);
+--card:light-dark(#ffffff,#151a29);--line:light-dark(#e1e3dc,#252b3e);
+--co:#2443ff;--co2:#1630c9;--lime:#c8f53a;--on:#ffffff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,Inter,sans-serif;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.6vw,44px)}h3{font-size:19px;font-weight:500}
+p{margin:0}a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(48px,7vw,104px) max(5vw,16px)}
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:var(--co);color:var(--on)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:14px max(5vw,16px);flex-wrap:wrap}
+.logo{font:700 17px Unbounded,sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:30px;height:30px;background:var(--lime);color:#11141b;display:grid;place-items:center;font-style:normal;font-size:13px;border-radius:6px}
+nav ul{display:flex;gap:6px;list-style:none;margin:0 0 0 auto;padding:0;flex-wrap:wrap}
+nav ul a{text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:500;font-size:15px;display:block}
+nav ul a:hover,nav ul a:focus-visible{background:rgba(255,255,255,.14)}
+/* hero */
+.hero{background:var(--co);color:var(--on);padding-top:clamp(32px,5vw,72px);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.tag{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);padding:7px 14px;border-radius:99px;font-size:14px;font-weight:500}
+.tag b{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 4px rgba(200,245,58,.25)}
+.hero h1{font-size:clamp(40px,5.6vw,72px);margin:22px 0 20px;font-weight:700}
+.hero h1 span{display:block;font-size:.5em;font-weight:500;margin-top:14px;color:#d9defe}
+.hero p.lead{font-size:18px;max-width:34em;color:#e4e8ff}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:10px;font-weight:600;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:16px}
+.btn.p{background:var(--lime);color:#11141b}
+.btn.g{border-color:rgba(255,255,255,.45);color:var(--on)}
+.btn:hover{transform:translateY(-2px)}.btn{transition:transform .2s}
+.btn:focus-visible,input:focus-visible,textarea:focus-visible,nav a:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+.fig{position:relative;aspect-ratio:6/5}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(32px,5vw,64px);border-top:1px solid rgba(255,255,255,.2)}
+.stats div{padding:22px 18px 30px 0}
+.stats strong{font:700 clamp(26px,3vw,38px) Unbounded,sans-serif;display:inline-block;color:#fff;border-bottom:4px solid var(--lime);padding-bottom:4px;margin-bottom:8px}
+.stats span{display:block}
+.stats span{font-size:15px;color:#d9defe}
+/* sections */
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 56px;align-items:end;margin-bottom:44px}
+.head p{color:var(--mute);font-size:17px;max-width:36em}
+.lvl{font:500 14px Unbounded,sans-serif;color:var(--co);margin-bottom:14px;display:block}
+:root[data-theme=dark] .lvl,:root[data-theme=dark] .step em{color:#9aa9ff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .lvl,:root:not([data-theme=light]) .step em{color:#9aa9ff}}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:12px}
+.card svg{width:44px;height:44px}
+.card p{color:var(--mute);font-size:15.5px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
+.chips span{font-size:13px;padding:4px 10px;border-radius:99px;background:light-dark(#eef0ff,#1f2640);color:light-dark(#1630c9,#c9d0ff);font-weight:500}
+/* adsense split */
+.ads{background:#11141b;color:#eef0f6}
+.ads .head p{color:#b9bfcc}
+.ads .lvl{color:#9aa9ff!important}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+.rule{display:grid;grid-template-columns:42px minmax(0,1fr);gap:16px;padding:20px 0;border-bottom:1px solid #2b303c}
+.rule i{width:42px;height:42px;border-radius:10px;background:var(--lime);color:#11141b;display:grid;place-items:center;font-style:normal;font:700 15px Unbounded,sans-serif}
+.rule h3{margin-bottom:4px}
+.rule p{color:#b9bfcc;font-size:15.5px}
+.panel{background:var(--co);color:var(--on);border-radius:18px;padding:30px;display:flex;flex-direction:column;gap:18px}
+.panel h3{font-size:22px}
+.meter{display:grid;gap:6px}
+.meter div{display:flex;justify-content:space-between;font-size:14px;font-weight:500}
+.meter span{height:10px;border-radius:99px;background:rgba(255,255,255,.18);overflow:hidden;display:block}
+.meter span b{display:block;height:100%;background:var(--lime);border-radius:inherit}
+.panel small{color:#d9defe;font-size:13px}
+/* game */
+.game .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.quote{margin-top:26px;background:var(--lime);color:#11141b;border-radius:18px;padding:clamp(24px,4vw,44px);display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:center}
+.quote p{font:500 clamp(19px,2.2vw,26px)/1.35 Unbounded,sans-serif}
+.quote ul{margin:0;padding-left:18px;font-weight:500}
+/* journey */
+.road{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;counter-reset:s}
+.step{border-top:3px solid var(--co);padding-top:20px}
+.step em{font-style:normal;font:700 14px Unbounded,sans-serif;color:var(--co)}
+.step h3{margin:8px 0 6px}.step p{color:var(--mute);font-size:15.5px}
+/* contact */
+.contact{background:var(--co);color:var(--on)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+.contact p{color:#e4e8ff;font-size:17px;margin-top:16px;max-width:30em}
+.mail{display:inline-block;margin-top:22px;font:500 clamp(16px,2vw,21px) Unbounded,sans-serif;color:#fff;text-decoration:none;border-bottom:3px solid var(--lime);padding-bottom:4px;overflow-wrap:anywhere}
+form{background:var(--card);color:var(--ink);border-radius:18px;padding:28px;display:grid;gap:14px}
+label{font-weight:600;font-size:14px;display:grid;gap:6px}
+input,textarea,select{font:16px Inter,sans-serif;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:48px}
+textarea{min-height:120px;resize:vertical}
+form .btn{background:var(--co);color:#fff;justify-content:center}
+#note{font-size:14px;color:var(--mute);min-height:1.2em}
+footer{padding:28px max(5vw,16px);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;color:var(--mute);max-width:1240px;margin:0 auto}
+/* motion */
+.hop{animation:hop 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center bottom}
+@keyframes hop{0%,100%{transform:translateY(0)}45%{transform:translateY(-18px)}}
+.coin{animation:spin 1.8s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes spin{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.2)}}
+@media(prefers-reduced-motion:reduce){.hop,.coin{animation:none}html{scroll-behavior:auto}.btn{transition:none}}
+@media(max-width:980px){.grid,.game .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.road{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.hero .wrap,.head,.split,.contact .wrap,.quote{grid-template-columns:minmax(0,1fr)}nav ul{margin:0;width:100%}}
+@media(max-width:600px){.grid,.game .grid,.road{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:minmax(0,1fr)}.stats div{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.15)}nav ul{display:none}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="#top"><i>MH</i>Muhammad Haroon</a>
+    <ul>
+      <li><a href="#seo">SEO</a></li>
+      <li><a href="#adsense">AdSense</a></li>
+      <li><a href="#games">Game Dev</a></li>
+      <li><a href="#journey">Journey</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero band" id="top">
+  <div class="wrap">
+    <div>
+      <span class="tag"><b></b>Available for projects &amp; collaborations</span>
+      <h1>I build sites that rank, earn — and games people play.<span>SEO Engineer · AdSense Specialist · Game Developer</span></h1>
+      <p class="lead">For 6+ years I've grown websites through search and monetized them with Google AdSense — understanding its policies from the inside. Alongside that, I build games with indie developer communities, from first prototype to playable release.</p>
+      <div class="cta">
+        <a class="btn p" href="#contact">Start a project →</a>
+        <a class="btn g" href="#seo">Explore my work</a>
+      </div>
+    </div>
+    <div class="fig" aria-label="Illustration: a game character climbing a rising traffic chart towards a number one flag">
+      <svg viewBox="0 0 600 500" role="img">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a5aff"/><stop offset="1" stop-color="#1b33d6"/></linearGradient>
+          <linearGradient id="blk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe4ff"/></linearGradient>
+          <g id="cn"><circle r="11" fill="#c8f53a"/><circle r="6" fill="none" stroke="#11141b" stroke-width="2.5"/></g>
+        </defs>
+        <rect x="10" y="10" width="580" height="480" rx="28" fill="url(#sky)"/>
+        <g stroke="rgba(255,255,255,.08)">
+          <path d="M10 130H590M10 230H590M10 330H590M10 430H590"/>
+        </g>
+        <!-- clouds -->
+        <g fill="rgba(255,255,255,.16)"><rect x="60" y="62" width="110" height="26" rx="13"/><rect x="88" y="46" width="60" height="26" rx="13"/><rect x="380" y="92" width="90" height="22" rx="11"/></g>
+        <!-- search bar -->
+        <g transform="translate(46 112)">
+          <rect width="250" height="44" rx="22" fill="#fff"/>
+          <circle cx="24" cy="22" r="8" fill="none" stroke="#2443ff" stroke-width="3"/><path d="M30 28l7 7" stroke="#2443ff" stroke-width="3" stroke-linecap="round"/>
+          <text x="48" y="28" font-family="Inter,sans-serif" font-size="15" font-weight="600" fill="#11141b">high-end developer</text>
+        </g>
+        <!-- staircase chart blocks -->
+        <g>
+          <rect x="40" y="400" width="80" height="80" fill="url(#blk)"/><rect x="40" y="400" width="80" height="8" fill="#c8f53a"/>
+          <rect x="130" y="360" width="80" height="120" fill="url(#blk)"/><rect x="130" y="360" width="80" height="8" fill="#c8f53a"/>
+          <rect x="220" y="310" width="80" height="170" fill="url(#blk)"/><rect x="220" y="310" width="80" height="8" fill="#c8f53a"/>
+          <rect x="310" y="250" width="80" height="230" fill="url(#blk)"/><rect x="310" y="250" width="80" height="8" fill="#c8f53a"/>
+          <rect x="400" y="180" width="80" height="300" fill="url(#blk)"/><rect x="400" y="180" width="80" height="8" fill="#c8f53a"/>
+          <g fill="#2443ff" opacity=".12"><rect x="112" y="400" width="8" height="80"/><rect x="202" y="360" width="8" height="120"/><rect x="292" y="310" width="8" height="170"/><rect x="382" y="250" width="8" height="230"/><rect x="472" y="180" width="8" height="300"/></g>
+          <g font-family="Unbounded,sans-serif" font-size="13" fill="#2443ff" font-weight="700" text-anchor="middle">
+            <text x="80" y="450">#48</text><text x="170" y="430">#21</text><text x="260" y="400">#9</text><text x="350" y="370">#3</text><text x="440" y="330">#1</text>
+          </g>
+        </g>
+        <!-- trend line -->
+        <path d="M80 392 L170 352 L260 302 L350 242 L440 172" fill="none" stroke="#c8f53a" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round"/>
+        <!-- coins -->
+        <use href="#cn" class="coin" x="170" y="322"/><use href="#cn" class="coin" x="260" y="272"/><use href="#cn" class="coin" x="440" y="140"/>
+        <!-- flag -->
+        <g transform="translate(500 70)">
+          <rect x="0" y="0" width="6" height="110" fill="#fff"/>
+          <path d="M6 4h62l-12 18 12 18H6z" fill="#c8f53a"/>
+          <text x="30" y="28" font-family="Unbounded,sans-serif" font-size="14" font-weight="700" fill="#11141b" text-anchor="middle">#1</text>
+          <rect x="-14" y="106" width="34" height="8" rx="4" fill="#11141b" opacity=".25"/>
+        </g>
+        <!-- character -->
+        <g class="hop" transform="translate(326 196)">
+          <ellipse cx="24" cy="54" rx="20" ry="4" fill="#11141b" opacity=".2"/>
+          <rect x="6" y="14" width="36" height="34" rx="9" fill="#11141b"/>
+          <rect x="12" y="20" width="24" height="14" rx="5" fill="#c8f53a"/>
+          <rect x="16" y="24" width="5" height="6" rx="2" fill="#11141b"/><rect x="27" y="24" width="5" height="6" rx="2" fill="#11141b"/>
+          <rect x="18" y="2" width="12" height="12" rx="3" fill="#fff"/>
+          <rect x="10" y="46" width="10" height="8" rx="3" fill="#11141b"/><rect x="28" y="46" width="10" height="8" rx="3" fill="#11141b"/>
+        </g>
+        <!-- HUD -->
+        <g transform="translate(46 34)" font-family="Unbounded,sans-serif" font-weight="700" font-size="13" fill="#fff">
+          <text x="300" y="20">LVL 6</text>
+          <rect x="360" y="8" width="130" height="14" rx="7" fill="rgba(255,255,255,.2)"/><rect x="360" y="8" width="104" height="14" rx="7" fill="#c8f53a"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+  <div class="wrap stats">
+    <div><strong>6+ yrs</strong><span>Hands-on SEO, ranking real websites</span></div>
+    <div><strong>AdSense</strong><span>Primary revenue source, policies known in depth</span></div>
+    <div><strong>Game Dev</strong><span>Built with multiple developer communities</span></div>
+  </div>
+</header>
+
+<main>
+<section class="band" id="seo">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="lvl">Level 1 — Search</span><h2>Six years of earning traffic the right way.</h2></div>
+      <p>Search has been my core craft since day one. I've built, ranked and maintained my own sites — so every technique below was tested on properties where the traffic paid the bills.</p>
+    </div>
+    <div class="grid" id="seoGrid"></div>
+  </div>
+</section>
+
+<section class="band ads" id="adsense">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="lvl">Level 2 — Monetization</span><h2>AdSense, understood from the inside.</h2></div>
+      <p>AdSense was the earning engine of my websites. That means I didn't just place ad units — I lived with the policies, the reviews and the revenue swings, and learned what keeps an account healthy for the long run.</p>
+    </div>
+    <div class="split">
+      <div id="rules"></div>
+      <aside class="panel">
+        <h3>What a healthy AdSense site balances</h3>
+        <div id="meters"></div>
+        <small>Illustrative priorities from my own approach — not account data.</small>
+        <a class="btn p" href="#contact" style="align-self:flex-start">Get a site audit →</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="band game" id="games">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="lvl">Level 3 — Play</span><h2>Game developer, built alongside communities.</h2></div>
+      <p>I've worked with several game development communities — contributing, collaborating and shipping together. Being inside those teams taught me how the game industry really works, from idea to player feedback.</p>
+    </div>
+    <div class="grid" id="gameGrid"></div>
+    <div class="quote">
+      <p>SEO taught me how people discover things. Games taught me how to keep them coming back.</p>
+      <ul><li>Player-first thinking</li><li>Team collaboration across time zones</li><li>Iterate fast, measure, improve</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="journey" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="lvl">The journey</span><h2>How the skills stacked up.</h2></div>
+      <p>Each stage built on the last — search brought the audience, AdSense turned it into income, and game development brought it all together into products people enjoy.</p>
+    </div>
+    <div class="road" id="road"></div>
+  </div>
+</section>
+</main>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <span class="lvl" style="color:#d9defe">Final level</span>
+      <h2>Let's build something that ranks — or plays.</h2>
+      <p>Need SEO growth, an AdSense-ready website, a policy review, or a hand on your next game? Send a message and I'll get back to you.</p>
+      <a class="mail" href="mailto:malikarmankhan645@gmail.com">malikarmankhan645@gmail.com</a>
+    </div>
+    <form id="f" novalidate>
+      <label>Your name<input id="n" name="name" autocomplete="name" required></label>
+      <label>Your email<input id="e" name="email" type="email" autocomplete="email" required></label>
+      <label>What do you need?
+        <select id="t"><option>SEO growth</option><option>AdSense approval / policy review</option><option>Game development</option><option>Something else</option></select>
+      </label>
+      <label>Message<textarea id="m" required></textarea></label>
+      <button class="btn" type="submit">Open email to send →</button>
+      <p id="note" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <span>© <span id="yr"></span> Muhammad Haroon</span>
+  <span>SEO · AdSense · Game Development</span>
+</footer>
+
+<script>
+{
+const ic={
+ search:'<svg viewBox="0 0 44 44"><rect width="44" height="44" rx="11" fill="#2443ff"/><circle cx="20" cy="20" r="8" fill="none" stroke="#fff" stroke-width="3"/><path d="M26 26l7 7" stroke="#c8f53a" stroke-width="3.5" stroke-linecap="round"/></svg>',
+ gear:'<svg viewBox="0 0 44 44"><rect width="44" height="44" rx="11" fill="#2443ff"/><circle cx="22" cy="22" r="6" fill="#c8f53a"/><circle cx="22" cy="22" r="11" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="5 4"/></svg>',
+ doc:'<svg viewBox="0 0 44 44"><rect width="44" height="44" rx="11" fill="#2443ff"/><rect x="13" y="10" width="18" height="24" rx="3" fill="#fff"/><path d="M17 17h10M17 22h10M17 27h6" stroke="#2443ff" stroke-width="2.5"/></svg>',
+ bolt:'<svg viewBox="0 0 44 44"><rect width="44" height="44" rx="11" fill="#2443ff"/><path d="M24 9l-10 15h8l-2 11 10-15h-8z" fill="#c8f53a"/></svg>',
+ link:'<svg viewBox="0 0 44 44"><rect width="44" height="44" rx="11" fill="#2443ff"/><rect x="9" y="18" width="15" height="8" rx="4" fill="none" stroke="#fff" stroke-width="3"/><rect x="20" y="18" width="15" height="8" rx="4" fill="none" stroke="#c8f53a" stroke-width="3"/></svg>',
+ chart:'<svg viewBox="0 0 44 44"><rect width="44" height="44" rx="11" fill="#2443ff"/><path d="M11 31h22" stroke="#fff" stroke-width="3"/><rect x="13" y="22" width="5" height="9" fill="#fff"/><rect x="20" y="17" width="5" height="14" fill="#fff"/><rect x="27" y="11" width="5" height="20" fill="#c8f53a"/></svg>',
+ pad:'<svg viewBox="0 0 44 44"><rect width="44" height="44" rx="11" fill="#11141b"/><rect x="8" y="15" width="28" height="15" rx="7" fill="#c8f53a"/><path d="M15 19v7M11.5 22.5h7" stroke="#11141b" stroke-width="2.5"/><circle cx="28" cy="21" r="2" fill="#11141b"/><circle cx="31" cy="25" r="2" fill="#11141b"/></svg>',
+ team:'<svg viewBox="0 0 44 44"><rect width="44" height="44" rx="11" fill="#11141b"/><circle cx="16" cy="17" r="5" fill="#fff"/><circle cx="28" cy="17" r="5" fill="#c8f53a"/><path d="M8 33c1-6 5-9 8-9s7 3 8 9M20 33c1-6 5-9 8-9s7 3 8 9" fill="none" stroke="#fff" stroke-width="2.5"/></svg>',
+ map:'<svg viewBox="0 0 44 44"><rect width="44" height="44" rx="11" fill="#11141b"/><path d="M9 13l8-3 10 3 8-3v21l-8 3-10-3-8 3z" fill="none" stroke="#fff" stroke-width="2.5"/><circle cx="22" cy="21" r="3.5" fill="#c8f53a"/></svg>',
+ coin:'<svg viewBox="0 0 44 44"><rect width="44" height="44" rx="11" fill="#11141b"/><circle cx="22" cy="22" r="11" fill="#c8f53a"/><circle cx="22" cy="22" r="6" fill="none" stroke="#11141b" stroke-width="2.5"/></svg>'
+};
+const seo=[
+ ['search','Keyword & intent research','Finding the queries real people type, mapping search intent, and planning content clusters that a site can actually win.',['Intent mapping','Topic clusters','Competitor gaps']],
+ ['gear','Technical SEO','Crawlability, indexing, site architecture, schema markup and internal linking — the foundation that lets content rank.',['Indexing','Schema','Sitemaps','Canonicals']],
+ ['bolt','Speed & Core Web Vitals','Fast, stable pages that pass LCP, INP and CLS — balancing performance with ads and scripts on the page.',['LCP','INP','CLS','Lazy loading']],
+ ['doc','Content strategy','Helpful, original content built around E-E-A-T, written for readers first and structured for search engines.',['E-E-A-T','On-page','Content audits']],
+ ['link','Authority building','Earning links and mentions the sustainable way, and keeping a clean backlink profile that survives algorithm updates.',['Outreach','Link audits','Digital PR']],
+ ['chart','Analytics & recovery','Reading Search Console and Analytics data, spotting drops early, and recovering traffic after core updates.',['Search Console','GA4','Update recovery']]
+];
+const rules=[
+ ['01','Approval-ready sites','Original content, clear navigation, privacy and contact pages, and the site quality reviewers expect before approval.'],
+ ['02','Policy compliance','Deep awareness of AdSense program policies and Google Publisher Policies — restricted content, ad placement rules and what gets ads limited.'],
+ ['03','Invalid traffic prevention','Protecting accounts from invalid clicks and suspicious traffic sources, and knowing how to respond to limits and warnings.'],
+ ['04','Revenue optimization','Ad placement, auto ads vs manual units, page RPM thinking and layout testing — without hurting user experience or rankings.']
+];
+const meters=[['Content quality',95],['Policy compliance',100],['User experience',90],['Ad density balance',70]];
+const game=[
+ ['pad','Gameplay development','Building game mechanics, systems and features that feel good to play.'],
+ ['team','Community collaboration','Worked with multiple developer communities — shared tasks, code and ideas as a team.'],
+ ['map','Design & iteration','Prototyping, playtesting and polishing levels based on real player feedback.'],
+ ['coin','Industry understanding','Learned the game business end-to-end: discovery, player retention and monetization.']
+];
+const road=[
+ ['Stage 1','SEO foundations','Started building websites and learning how search engines discover, judge and rank pages.'],
+ ['Stage 2','Ranking & growth','Scaled my own sites with technical SEO, content strategy and authority building over 6+ years.'],
+ ['Stage 3','AdSense monetization','Turned organic traffic into revenue with AdSense, mastering its policies and optimization.'],
+ ['Stage 4','Game development','Joined game dev communities, built games together and understood the industry from the inside.']
+];
+const card=x=>`<article class="card">${ic[x[0]]}<h3>${x[1]}</h3><p>${x[2]}</p>${x[3]?`<div class="chips">${x[3].map(c=>`<span>${c}</span>`).join('')}</div>`:''}</article>`;
+document.getElementById('seoGrid').innerHTML=seo.map(card).join('');
+document.getElementById('gameGrid').innerHTML=game.map(card).join('');
+document.getElementById('rules').innerHTML=rules.map(r=>`<div class="rule"><i>${r[0]}</i><div><h3>${r[1]}</h3><p>${r[2]}</p></div></div>`).join('');
+document.getElementById('meters').innerHTML=meters.map(m=>`<div class="meter"><div><span style="all:unset">${m[0]}</span><span style="all:unset">${m[1]}%</span></div><span><b style="width:${m[1]}%"></b></span></div>`).join('');
+document.getElementById('road').innerHTML=road.map(s=>`<div class="step"><em>${s[0]}</em><h3>${s[1]}</h3><p>${s[2]}</p></div>`).join('');
+document.getElementById('yr').textContent=new Date().getFullYear();
+const f=document.getElementById('f'),note=document.getElementById('note');
+f.addEventListener('submit',ev=>{
+  ev.preventDefault();
+  const n=document.getElementById('n').value.trim(),e=document.getElementById('e').value.trim(),m=document.getElementById('m').value.trim(),t=document.getElementById('t').value;
+  if(!n||!/^\S+@\S+\.\S+$/.test(e)||!m){note.textContent='Please fill in your name, a valid email and a message.';return}
+  const body=`Name: ${n}\nEmail: ${e}\n\n${m}`;
+  location.href=`mailto:malikarmankhan645@gmail.com?subject=${encodeURIComponent('Portfolio enquiry: '+t)}&body=${encodeURIComponent(body)}`;
+  note.textContent='Your email app should open with the message ready. If not, write to malikarmankhan645@gmail.com directly.';
+});
+}
+</script>
+</body>
+</html>
